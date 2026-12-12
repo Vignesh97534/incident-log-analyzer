@@ -1,0 +1,6 @@
+{
+  "name": "Incident Log Analyzer",
+  "description": "Server log preprocessing and AI root-cause analysis dashboard for on-call engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
